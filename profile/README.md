@@ -35,6 +35,14 @@ This organization hosts public documentation and community resources. The Browse
 
 [Changelog](https://browserpair.com/changelog/) · [Status](https://status.browserpair.com/) · [Support](https://browserpair.com/support)
 
+## Plans
+
+Free includes 100 task credits per UTC calendar month, one connected browser and two active agent keys. Pro is €5 per month, with 2,000 credits per paid billing period, up to five browsers and ten active agent keys. Active Pro accounts can buy 1,000 additional non-expiring credits for €3. Monthly credits do not roll over. One accepted browser task uses one credit; browser time, screenshots and individual MCP/REST actions are not billed separately by BrowserPair. A user's AI provider may charge separately. An identical idempotent retry does not create or charge a second task. Check [current pricing](https://browserpair.com/pricing/) and your account's usage for exact limits and reset time.
+
+BrowserPair normally works in its task tabs in the background so you can continue using Chrome. A task may need you to grant site access, approve an operation or enter information yourself. Keep the paired browser online; do not assume every page works unattended.
+
+Call `tools/list` first. OAuth-connected clients use named action tools; agent-key MCP clients use `task_respond` with an action object. ChatGPT's published plugin exposes a narrower surface (no WebMCP pass-through or batch tool); do not assume another client's tools are available. Never invent tools, refs or interaction generations.
+
 ## Permission modes
 
 Both modes work on every website and offer every browser tool. Standard asks only before payments and purchases, sign-in, account or security changes, deleting, sending or publishing, and passwords or secrets. File uploads and downloads are enabled by default in both modes and can be disabled separately in account Permissions. Developer has no mode confirmations. Task-requested confirmations and Chrome site permissions still apply; Chrome may ask you to grant site access.
