@@ -6,7 +6,7 @@ Thank you for helping improve BrowserPair's public documentation and developer r
 
 - Reproducible product reports: https://github.com/BrowserPair/browserpair/issues
 - Product suggestions and feature requests: https://feedback.browserpair.com/
-- Documentation: https://github.com/BrowserPair/docs (published at https://docs.browserpair.com/)
+- Public documentation resources: https://github.com/BrowserPair/docs; live guides: https://docs.browserpair.com/
 - Integration examples: https://github.com/BrowserPair/examples
 - Official client/editor integrations: https://github.com/BrowserPair/browserpair-integrations
 - Reusable workflows: https://github.com/BrowserPair/skills
