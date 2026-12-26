@@ -3,7 +3,7 @@ description: Report a reproducible BrowserPair product or public-resource proble
 body:
   - type: markdown
     attributes:
-      value: "Do not include agent keys, cookies, private page content or personal data. For security issues use https://browserpair.com/security."
+      value: "Keep passwords, agent keys, cookies, private page content and personal data out of public issues. Check https://status.browserpair.com/ before reporting an outage. Report security issues privately via https://browserpair.com/security/; account support is at https://browserpair.com/support/."
   - type: textarea
     id: expected
     attributes:
@@ -29,9 +29,14 @@ body:
     id: version
     attributes:
       label: BrowserPair and browser versions
-      description: Include extension version, Chrome version and operating system when relevant.
+      description: Include extension version, Chrome version and operating system when relevant. Check the Chrome Web Store listing for the currently published extension.
+  - type: input
+    id: context
+    attributes:
+      label: Connection and permission mode
+      description: ChatGPT, Claude, custom MCP, REST or managed task; Standard or Developer (if relevant). Do not include credentials or account IDs.
   - type: textarea
     id: checks
     attributes:
       label: Verification and evidence
-      description: What did you inspect? Redact screenshots and logs before sharing.
+      description: What did you inspect? Distinguish an executed action from a verified outcome. Redact screenshots and logs; do not replay uncertain actions.

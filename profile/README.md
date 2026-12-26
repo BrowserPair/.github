@@ -24,20 +24,22 @@ Check the [Chrome Web Store listing](https://chromewebstore.google.com/detail/ag
 
 ## How it works
 
-1. Pair your Chrome profile with BrowserPair.
-2. Choose the browser, task intent and Standard or Developer mode.
-3. For ChatGPT, [open the published BrowserPair plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac5859a310c8191b959b4cfd69b2668) and choose **Connect**. For Claude or other supported agents, use MCP/REST; you can also configure your own model in the app.
-4. Review approvals when needed and verify the result on the page.
+1. Install the extension on a computer with Chrome, pair your profile with BrowserPair and confirm that it is online.
+2. Choose the browser and task intent. Review the account-wide Standard or Developer mode.
+3. For ChatGPT, [open the published BrowserPair plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ac5859a310c8191b959b4cfd69b2668) and choose **Connect**. Follow the [Claude guide](https://docs.browserpair.com/claude) or the [Remote MCP guide](https://docs.browserpair.com/remote-mcp) for other clients. Use an agent key for direct integrations, or configure your own Agent Model for managed tasks in the app.
+4. Try a read-only task before working with private or state-changing pages. Review approvals when needed and inspect the result.
 
 Signed-in sessions stay in your Chrome profile. Task observations may reach your connected model; see [Security](https://browserpair.com/security) and [Privacy](https://browserpair.com/privacy).
 
 This organization hosts public documentation and community resources. The BrowserPair application source is maintained separately and is private.
 
-[Changelog](https://browserpair.com/changelog/) · [Status](https://status.browserpair.com/) · [Support](https://browserpair.com/support)
+[Changelog](https://browserpair.com/changelog/) · [Status](https://status.browserpair.com/) · [Support](https://browserpair.com/support/) · [Feedback](https://feedback.browserpair.com/)
 
 ## Plans
 
-Free includes 100 task credits per UTC calendar month, one connected browser and two active agent keys. Pro is €5 per month, with 2,000 credits per paid billing period, up to five browsers and ten active agent keys. Active Pro accounts can buy 1,000 additional non-expiring credits for €3. Monthly credits do not roll over. One accepted browser task uses one credit; browser time, screenshots and individual MCP/REST actions are not billed separately by BrowserPair. A user's AI provider may charge separately. An identical idempotent retry does not create or charge a second task. Check [current pricing](https://browserpair.com/pricing/) and your account's usage for exact limits and reset time.
+Free starts with 50 monthly task credits, one connected browser and two active agent keys. Accounts originally entitled to 100 Free credits keep that allowance, including when returning from Pro. Pro costs €5/month and includes 2,000 credits per billing period, up to five browsers, ten active agent keys and in-app live support. Active Pro accounts can buy 1,000 additional credits for €3; purchased credits never expire and remain attached to the account after cancellation. Free resets at 00:00 UTC on the first of each month; Pro resets each billing period. Unused monthly credits do not carry over.
+
+A browser-accepted task uses one credit; individual clicks, browser time and screenshots are not separately billed by BrowserPair. A task your browser never accepts costs nothing, and reconnection or an identical idempotent creation retry does not charge a second task. A separate AI provider may charge for its services. Refer to [current pricing](https://browserpair.com/pricing/) and your account's usage for the applicable allowance and reset time.
 
 BrowserPair normally works in its task tabs in the background so you can continue using Chrome. A task may need you to grant site access, approve an operation or enter information yourself. Keep the paired browser online; do not assume every page works unattended.
 
@@ -45,9 +47,9 @@ Call `tools/list` first. OAuth-connected clients use named action tools; agent-k
 
 ## Permission modes
 
-Neither mode imposes a BrowserPair website allowlist or a mode-specific capability list. Actual MCP tools depend on the connection; Chrome protected pages, host permissions, managed policy, browser scope and task intent still apply. Standard asks only before payments and purchases, sign-in, account or security changes, deleting, sending or publishing, and passwords or secrets. File uploads and downloads are enabled by default in both modes and can be disabled separately in account Permissions. Developer has no mode confirmations. Task-requested confirmations and Chrome site permissions still apply; Chrome may ask you to grant site access.
+Neither mode imposes a BrowserPair website allowlist or a mode-specific capability list. Actual MCP tools depend on the connection; Chrome protected pages, host permissions, managed policy, browser scope and task intent still apply. Standard asks only before payments and purchases, sign-in, account or security changes, deleting, sending or publishing, and passwords or secrets. File uploads and downloads are enabled by default in both modes and can be disabled separately in account Permissions. Developer requires an explicit acknowledgement and adds no mode confirmations. Task-requested confirmations and Chrome site permissions still apply; Chrome may ask you to grant site access.
 
-Sign in with Google, GitHub or email/password. Remote MCP: `https://mcp.browserpair.com`; REST: `https://api.browserpair.com`.
+Sign in with Google, GitHub or email/password. Remote MCP: `https://mcp.browserpair.com` (`/mcp` is also supported); REST: `https://api.browserpair.com`.
 
 Agents can observe bounded full-document interactive references and search captured full-page text; unloaded or virtualized content may be absent. Outcomes are reported as verified only when supported by page evidence. Uncertain steps are never repeated automatically.
 
